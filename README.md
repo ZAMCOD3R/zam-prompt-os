@@ -6,6 +6,12 @@ Production deployment is not published yet. The included demo runs locally witho
 
 ![ZAM PromptOS landing page](docs/screenshots/landing-1440.png)
 
+## Portfolio highlights
+
+**Focus:** Prompt engineering, modular instruction routing, safe provider integration and responsive product design.
+
+**Try locally:** The credential-free demo illustrates the workflow without claiming live AI inference.
+
 ## What it does
 
 - Generate, optimize and audit prompts with Quick, Pro and Deep depth.
@@ -102,7 +108,7 @@ Start the app before browser tests. Set `PLAYWRIGHT_BASE_URL` to use another loc
 
 Original work includes ZAM's modular instruction routing, constraint-preserving optimizer, audit contract, safe managed skill installer, regression corpus, independently designed web interface, selective server adapter and local data workflows. Boris Prompts informed conceptual research; no Boris prompt text is shipped. Vibe Coding and REA were development methodology aids, not application runtime dependencies. See [acknowledgements](ACKNOWLEDGEMENTS.md).
 
-A distribution license for the new ZAM material has not yet been selected by the owner. This repository does not grant an open-source license by implication. Public release awaits owner approval.
+Original ZAM material is covered by the MIT license described below. Third-party material retains its own applicable terms.
 
 ## Known limitations
 
